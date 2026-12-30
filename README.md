@@ -65,6 +65,9 @@ python3 epaper_trans_to.py image.png --no-rotate-180
 - 画面種別やドライバフローを書き換えるDA/DBコマンド、PIN認証・PIN変更は実装していません。
 - NFCリーダーは、利用する国や地域の法令・認証に合ったものを使ってください。
 - 書き込みに失敗した場合は、名札の置き位置を少しずつ変えて、LEDが強く光る位置を探してください。
+- GUIにはPython標準ライブラリのtkinterを使います。
+macOS付属のPythonではtkinterが正常に動かない場合があるため、GUIを使う場合はpython.org版、MacPorts版、Homebrew版など、Tcl/Tk対応のPythonを使ってください。
+`python3 -m tkinter`で小さなウィンドウが開けば、GUIを使えます。
 
 ## 背景
 
