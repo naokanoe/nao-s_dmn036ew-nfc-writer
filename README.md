@@ -18,7 +18,7 @@ Good Display DMN036EW（3.6インチ、400×600、Spectra 6、NFC給電）へ、
 - Good Display DMN036EW
 - Circle CIR315 CL
 - macOS
-- Python 3
+- Python 3.9以降
 - Pillow
 - pyscard
 
