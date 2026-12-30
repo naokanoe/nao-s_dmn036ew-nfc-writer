@@ -21,6 +21,7 @@ Good Display DMN036EW（3.6インチ、400×600、Spectra 6、NFC給電）へ、
 - Python 3.9以降
 - Pillow
 - pyscard
+- numpy
 
 ほかのPC/SCリーダーでも動く可能性がありますが、未確認です。
 
